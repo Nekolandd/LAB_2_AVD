@@ -1,0 +1,16 @@
+# Gradle / Build
+.gradle/
+/build
+/app/build
+
+# Android Studio
+*.iml
+.idea/
+*.DS_Store
+/local.properties
+
+# 🔴 SEGURIDAD — NUNCA subir a Git
+*.jks
+*.keystore
+keystore.properties
+google-services.json
